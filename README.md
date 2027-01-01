@@ -2,6 +2,8 @@
 
 > **Position**: derive the algebraic structure of Higgs + Yukawa from the framework's **distinctive emergence chain**, focusing on "can the source of emergence force out distinctive predictions" (Yukawa coupling structure relations / color ⟹ chirality / a unified origin of SU(2)×SU(3)).
 > **Difference from Connes**: Connes takes $A=\mathbb C\oplus\mathbb H\oplus M_3$ as an **input** and computes the Higgs/Yukawa forms from inner fluctuations. This framework does **not** input that algebra — it **emerges** su(3) from the automorphism group $S_3$ of two Z₂'s (chirality Γ × conjugation K). That "source uniqueness" is what Connes lacks — and this project's distinctive predictions are mined from exactly there.
+>
+> **Entry point**: the full map of the theory — all 93 Zenodo records and the six code repositories — is the [Quantum Tide Theory 3.0 Preprint Navigation Guide](https://doi.org/10.5281/zenodo.25871357) (DOI 10.5281/zenodo.25871357).
 
 ## The distinctive emergence chain (per preprint 1.9)
 
