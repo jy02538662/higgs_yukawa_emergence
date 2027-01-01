@@ -1,53 +1,53 @@
-# Higgs-Yukawa Emergence — 量子潮水理论 · 第 4 步（希格斯 + Yukawa）
+# Higgs-Yukawa Emergence — Quantum Tide Theory · Step 4 (Higgs + Yukawa)
 
-> **定位**：从框架**独有的涌现链**推希格斯 + Yukawa 的代数结构，重点挖「涌现来源能否逼出独有预言」（Yukawa 耦合结构关系 / 颜色⟹手征 / SU(2)×SU(3) 统一来源）。
-> **与 Connes 的差异**：Connes 把 $A=\mathbb C\oplus\mathbb H\oplus M_3$ 当**输入**，从内涨落算希格斯/Yukawa 形式。本框架**不是输入**这个代数，而是从两个 Z₂（手征 Γ × 共轭 K）的自同构 S₃ **涌现**出 su(3)。这个「来源唯一性」是 Connes 没有的——本项目的独有预言就从这里挖。
+> **Position**: derive the algebraic structure of Higgs + Yukawa from the framework's **distinctive emergence chain**, focusing on "can the source of emergence force out distinctive predictions" (Yukawa coupling structure relations / color ⟹ chirality / a unified origin of SU(2)×SU(3)).
+> **Difference from Connes**: Connes takes $A=\mathbb C\oplus\mathbb H\oplus M_3$ as an **input** and computes the Higgs/Yukawa forms from inner fluctuations. This framework does **not** input that algebra — it **emerges** su(3) from the automorphism group $S_3$ of two Z₂'s (chirality Γ × conjugation K). That "source uniqueness" is what Connes lacks — and this project's distinctive predictions are mined from exactly there.
 
-## 独有涌现链（据，预印本 1.9）
+## The distinctive emergence chain (per preprint 1.9)
 
-$$\text{手征 }\Gamma \times \text{共轭 }K \ (\mathbb Z_2\times\mathbb Z_2) \xrightarrow{\text{Aut}} S_3 = SU(3)\text{ 的 Weyl 群} \xrightarrow{120^\circ} A_2 \xrightarrow{\text{Serre}} su(3)$$
+$$\text{chirality }\Gamma \times \text{conjugation }K \ (\mathbb Z_2\times\mathbb Z_2) \xrightarrow{\text{Aut}} S_3 = \text{Weyl group of } SU(3) \xrightarrow{120^\circ} A_2 \xrightarrow{\text{Serre}} su(3)$$
 
-基本表示：$3 = 2 \oplus 1$（旋量 ⊕ 相位），与框架已有的 $\mathbb C^2$（断裂旋量）+ $\mathbb C$（观察相位）一致。
+Fundamental representation: $3 = 2 \oplus 1$ (spinor ⊕ phase), consistent with the framework's existing $\mathbb C^2$ (broken spinor) + $\mathbb C$ (observation phase).
 
-## 6 个步骤（v9 第 4 步）
+## The 6 steps (v9 Step 4)
 
-1. 确定有限 Hilbert 空间 $H_F$（一代？哪些表示？）
-2. 构造有限 Dirac $D_F$（非对角块 $M$ 的矩阵形式）
-3. 确定实结构 $J$（电荷共轭）
-4. 计算内涨落 $D_F \to D_F + A + JAJ^{-1}$
-5. 提取 $a_4$（希格斯势 + Yukawa 耦合）
-6. 验证：对比标准模型
+1. Fix the finite Hilbert space $H_F$ (one generation? which representations?)
+2. Construct the finite Dirac operator $D_F$ (the matrix form of the off-diagonal block $M$)
+3. Fix the real structure $J$ (charge conjugation)
+4. Compute the inner fluctuations $D_F \to D_F + A + JAJ^{-1}$
+5. Extract $a_4$ (Higgs potential + Yukawa couplings)
+6. Verify against the Standard Model
 
-## 独有预言的挖点（重点）
+## Where the distinctive predictions are mined (the point)
 
-- **Yukawa 结构关系**：su(3) 来源 = S₃（两 Z₂ 自同构），可能约束三代 Yukawa 耦合之间满足结构关系（Connes 输入法给不出）。
-- **颜色 ⟹ 手征**：颜色三重态 = 手征×共轭的涌现 ⟹ 颜色必伴随手征（门 3 的可检验形式）。
-- **SU(2)×SU(3) 统一来源**：「断裂→二元→SU(2)」与「两 Z₂→S₃→SU(3)」可能同一自指结构。
+- **Yukawa structure relations**: the su(3) origin = S₃ (the automorphism group of two Z₂'s) may constrain the three-generation Yukawa couplings to satisfy structural relations (which Connes's input method cannot give).
+- **Color ⟹ chirality**: the color triplet = an emergence of chirality × conjugation ⟹ color necessarily comes with chirality (the testable form of Gate 3).
+- **A unified origin of SU(2)×SU(3)**: "breaking → binary → SU(2)" and "two Z₂'s → S₃ → SU(3)" may be the same self-referential structure.
 
-## 实验清单
+## Experiment list
 
-| 实验 | 类型 | 问题 | 结果 |
+| Experiment | Type | Question | Result |
 | --- | --- | --- | --- |
-| `exp_hf_representation` | 符号 | H_F 表示，3=2⊕1 分支（Casimir [3/4,3/4,0]） | 见 `_last_run.json` |
-| `exp_hf_three_generation` | 符号 | H_F = 三代 90 维，颜色 3=2⊕1 维度一致 | 见 `_last_run.json` |
-| `exp_yukawa_color_schur` | 符号 | Schur 引理：完整 su(3) ⟹ Yukawa 对颜色平庸 | 见 `_last_run.json` |
-| `exp_yukawa_M_structure` | 符号 | 完整 M 块结构（一代 8×7 + 三代 24×21） | 见 `_last_run.json` |
-| `exp_J_real_structure` | 符号 | 实结构 J（电荷共轭，J²=1，H_F 30/90） | 见 `_last_run.json` |
-| `exp_J_KO_axioms` | 符号 | J 完整 KO 维数 6 公理（γ 手征 + JD=DJ + Jγ=−γJ + order-zero/one） | 见 `_last_run.json` |
-| `exp_inner_fluctuation_complete` | 符号+数值 | 内涨落 → 规范场 U(1)×SU(2)×SU(3) + 希格斯 φ∝M → a₄ λφ⁴ → 对比标准模型 | 见 `_last_run.json` |
-| `exp_CKM_structure` | 符号 | 代间混合（CKM/PMNS）= 标准结果，无框架独有约束 | 见 `_last_run.json` |
-| `exp_su3_uniqueness` | 符号+数值 | su(3) 来源唯一性：方向 1（Γ、K 独立）+ 方向 2（找第三个 Z₂）+ 方向 3 开放 | 见 `_last_run.json` |
-| `exp_a4_higgs_yukawa` | 符号 | 探底：希格斯+Yukawa = Connes 标准，无框架独有新预言 | 见 `_last_run.json` |
-| `two_z2_check` | 符号 | 两个 Z₂（断裂 + 手征/上下）是否唯一独立 → Aut(Z₂×Z₂)=S₃ | 纯 print |
-| `z2_to_su3` | 符号 | Z₂ → S₃ → A₂ → su(3) 是否自动、唯一、循环 | 纯 print |
-| `z3_s3_a2_su3` | 符号 | Z₃ + Z₂ → S₃(Weyl群) → A₂ → su(3) 唯一生成 | 纯 print |
-| `doubt_check` | 符号 | 两个 Z₂（Γ+K）是否唯一自同构 S₃；手性反转 120° | 纯 print |
-| `lambda47_auto` | 符号 | λ_4-7 是「缺的」还是「A2 系统自动生成」；3 是否 C+C² 自动 | 纯 print |
-| `realification_check` | 符号 | 实化(realification)能否给「手性反转」的 120° 形式 | 纯 print |
-| `rigor_check` | 符号 | 严格化：120° 旋转是否唯一（自动 vs 手写，3=2⊕1 结构匹配）| 纯 print |
-| `split_chirality_check` | 符号 | 断裂（二元闭合）vs 手征（bipartite）是否同一个 Z₂ | 纯 print |
+| `exp_hf_representation` | symbolic | H_F representations, the 3=2⊕1 branching (Casimirs [3/4,3/4,0]) | see `_last_run.json` |
+| `exp_hf_three_generation` | symbolic | H_F = 90-dim for three generations; color 3=2⊕1 dimension consistent | see `_last_run.json` |
+| `exp_yukawa_color_schur` | symbolic | Schur's lemma: full su(3) ⟹ Yukawa trivial in color | see `_last_run.json` |
+| `exp_yukawa_M_structure` | symbolic | full M block structure (one generation 8×7; three generations 24×21) | see `_last_run.json` |
+| `exp_J_real_structure` | symbolic | real structure J (charge conjugation, J²=1, H_F 30/90) | see `_last_run.json` |
+| `exp_J_KO_axioms` | symbolic | the full KO-dimension-6 axioms of J (γ chirality + JD=DJ + Jγ=−γJ + order-zero/one) | see `_last_run.json` |
+| `exp_inner_fluctuation_complete` | symbolic+numerical | inner fluctuations → gauge U(1)×SU(2)×SU(3) + Higgs φ∝M → a₄ λφ⁴ → SM comparison | see `_last_run.json` |
+| `exp_CKM_structure` | symbolic | inter-generation mixing (CKM/PMNS) = standard result, no framework-specific constraint | see `_last_run.json` |
+| `exp_su3_uniqueness` | symbolic+numerical | su(3) source uniqueness: route 1 (Γ, K independent) + route 2 (search for a third Z₂) + route 3 open | see `_last_run.json` |
+| `exp_a4_higgs_yukawa` | symbolic | bottom line: Higgs+Yukawa = Connes standard, no framework-specific new prediction | see `_last_run.json` |
+| `two_z2_check` | symbolic | are the two Z₂'s (breaking + chirality/up-down) the unique independent ones → Aut(Z₂×Z₂)=S₃ | pure print |
+| `z2_to_su3` | symbolic | is Z₂ → S₃ → A₂ → su(3) automatic, unique, circular | pure print |
+| `z3_s3_a2_su3` | symbolic | Z₃ + Z₂ → S₃ (Weyl group) → A₂ → su(3) uniquely generated | pure print |
+| `doubt_check` | symbolic | are the two Z₂'s (Γ+K) uniquely automorphic to S₃; chirality reversal 120° | pure print |
+| `lambda47_auto` | symbolic | are λ_4–7 "missing" or "auto-generated by the A₂ system"; is 3 = C+C² automatic | pure print |
+| `realification_check` | symbolic | can realification give the 120° form of "chirality reversal" | pure print |
+| `rigor_check` | symbolic | rigorization: is the 120° rotation unique (automatic vs handwritten, 3=2⊕1 structure match) | pure print |
+| `split_chirality_check` | symbolic | is breaking (binary closure) vs chirality (bipartite) the same Z₂ | pure print |
 
-## 运行
+## Run
 
 ```bash
 py -m experiments.exp_hf_representation
@@ -70,15 +70,16 @@ py -m experiments.rigor_check
 py -m experiments.split_chirality_check
 ```
 
-## 最终结论（2026-09-25 探底 + 完整推导 + 留白补齐）
+## Final conclusions (2026-09-25: bottom-line probe + full derivation + blanks filled)
 
-- **探底**：可观测形式（希格斯势 λφ⁴、Yukawa、CKM）全是 Connes 1997 标准结果；独有预言候选「第三种颜色 Yukawa 耦合不同」被 Schur 引理否掉；3=2⊕1 是标准分支规则不产生物理后果。
-- **完整推导**：6 步走通（H_F → M 块结构 → J KO 公理 → 内涨落 → a₄ → 对比标准模型量子数对上）。补 TOE 完整度 + 自洽性验证 + 来源唯一性落地。
-- **关键发现**：J 必须同时交换粒子↔反粒子和左↔右 ⟹ 要求 H_L=H_R 等维 ⟹ **标准模型必须含右手中微子**才能满足 KO 维数 6 公理。
-- **留白**：order-one 是非平凡约束（约束 M 形式）；su(3) 来源唯一性是开放问题（非本步留白）。
-- **框架独有性只在「来源唯一性」层**：su(3)=S₃（绕开八元数），不改变可观测形式。
+- **Bottom line**: the observable forms (Higgs potential λφ⁴, Yukawa, CKM) are all Connes 1997 standard results; the distinctive-prediction candidate "the third-color Yukawa coupling differs" is killed by Schur's lemma; 3=2⊕1 is a standard branching rule with no physical consequences.
+- **Full derivation**: the 6 steps go through (H_F → M block structure → J KO axioms → inner fluctuations → a₄ → SM quantum-number comparison matches).
+- **Key finding**: J must simultaneously exchange particle↔antiparticle and left↔right ⟹ requires dim H_L = dim H_R ⟹ **the Standard Model must contain right-handed neutrinos** to satisfy the KO-dimension-6 axioms.
+- **Blanks**: order-one is a non-trivial constraint (constrains the form of M); su(3) source uniqueness is an open problem (not a blank of this step).
+- **The framework's distinctiveness lives only at the "source uniqueness" layer**: su(3)=S₃ (bypassing the octonions), which does not change the observable forms.
 
-## 关联
+## Related
 
-- vault：[[量子潮水理论行动指南 v9]] 第 4 步、[[第4步探底：希格斯Yukawa是Connes标准结果无框架独有新预言]]、[[门3收口：颜色手征关联（颜色⟹手征）结构约束方向]]
-- 上游：预印本 1.9《代数 A 的唯一性：su(3) 从两个 Z₂ 的自同构 S₃ 涌现》
+- Vault: 《量子潮水理论行动指南 v9》 Step 4; 《第4步探底：希格斯Yukawa是Connes标准结果无框架独有新预言》; 《门3收口：颜色手征关联（颜色⟹手征）结构约束方向》
+- Upstream: preprint 1.9 *Uniqueness of algebra A: su(3) emerges from the automorphism group S₃ of two Z₂ symmetries* — DOI [10.5281/zenodo.22918418](https://doi.org/10.5281/zenodo.22918418)
+- Archived copy of this repository: [10.5281/zenodo.25833601](https://doi.org/10.5281/zenodo.25833601)
