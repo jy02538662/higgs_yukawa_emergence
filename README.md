@@ -82,6 +82,6 @@ py -m experiments.split_chirality_check
 
 ## Related
 
-- Vault: 《量子潮水理论行动指南 v9》 Step 4; 《第4步探底：希格斯Yukawa是Connes标准结果无框架独有新预言》; 《门3收口：颜色手征关联（颜色⟹手征）结构约束方向》
+- Related working derivations: the v9 action-guide Step 4; the bottom-line probe of the Higgs/Yukawa step (the observable forms are Connes-standard, no framework-specific new prediction); the Gate 3 closure (color ⟹ chirality, structural-constraint direction).
 - Upstream: preprint 1.9 *Uniqueness of algebra A: su(3) emerges from the automorphism group S₃ of two Z₂ symmetries* — DOI [10.5281/zenodo.22918418](https://doi.org/10.5281/zenodo.22918418)
 - Archived copy of this repository: [10.5281/zenodo.25833601](https://doi.org/10.5281/zenodo.25833601)
